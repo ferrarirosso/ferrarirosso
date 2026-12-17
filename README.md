@@ -14,15 +14,22 @@ I’m a **Microsoft MVP** for Microsoft 365 Development and SharePoint. I’ve s
 
 [My articles on PuntoBello](https://www.puntobello.ch/en/nello/) · [LinkedIn](https://www.linkedin.com/in/nello-d-andrea/) · [Credly](https://www.credly.com/users/nello-d-andrea/badges/credly) · [Email](mailto:nello@dandrea.ch)
 
-## ESPC webinars
+## Speaking & community
 
-**[More Than Switching On AI — Semantic Search in SharePoint](https://espc.tech/learning-hub/webinar/more-than-switching-on-ai-semantic-search-for-a-multilingual-sharepoint-intranet/)** · Nov 2026<br>Fabian Hutzli, Nicole Beck Dekkara and I compared three search approaches across four languages. We checked citations and tested questions with no answer in the source documents.<br>[Copilot Search and Retrieval APIs](https://www.puntobello.ch/en/nello/copilot_api_showcase/) · [Sample code](https://github.com/ferrarirosso/react-copilot-apis)
+**[More Than Switching On AI — Semantic Search in SharePoint](https://espc.tech/learning-hub/webinar/more-than-switching-on-ai-semantic-search-for-a-multilingual-sharepoint-intranet/)** · ESPC, Nov 2026<br>Fabian Hutzli, Nicole Beck Dekkara and I compared three search approaches across four languages. We checked citations and tested questions with no answer in the source documents.<br>[Copilot Search and Retrieval APIs](https://www.puntobello.ch/en/nello/copilot_api_showcase/) · [Sample code](https://github.com/ferrarirosso/react-copilot-apis)
 
-**[Succeeding with SPFx — Building reusable components](https://espc.tech/learning-hub/webinar/succeeding-with-spfx-building-reusable-components-that-scale-across-your-enterprise/)** · 2025<br>I showed how our SharePoint Framework (SPFx) prototype grew into a set of components serving **6,000+ employees**.
+**[Succeeding with SPFx — Building reusable components](https://espc.tech/learning-hub/webinar/succeeding-with-spfx-building-reusable-components-that-scale-across-your-enterprise/)** · ESPC, 2025<br>I showed how our SharePoint Framework (SPFx) prototype grew into a set of components serving **6,000+ employees**.
+
+**Microsoft 365 community demos**
+
+- [Building Negotiation Lab with a Copilot UX component](https://www.youtube.com/watch?v=ahUDb2a5Fr0) · Community call, Oct 2026
+- [Testing the Copilot Retrieval and Search APIs with SPFx](https://www.youtube.com/watch?v=ggpPD55bt7s) · Microsoft Community Learning, Apr 2026
+
+[Browse my contributions in the Microsoft Sample Solution Gallery](https://adoption.microsoft.com/en-us/sample-solution-gallery/ferrarirosso/)
 
 ## SPFx Copilot UX Components
 
-My [26 merged pull requests](https://github.com/search?q=author%3Aferrarirosso+org%3Apnp+is%3Amerged+is%3Apublic&type=pullrequests) across five PnP repositories include these three [Copilot samples](https://github.com/pnp/spfx-copilot-components).
+I recently contributed these three [Copilot samples](https://github.com/pnp/spfx-copilot-components) to PnP.
 
 - **[Content Lens](https://github.com/pnp/spfx-copilot-components/tree/main/samples/sharepoint-content-lens)** highlights Copilot’s editorial feedback directly on live SharePoint pages.
 - **[Negotiation Lab](https://github.com/pnp/spfx-copilot-components/tree/main/samples/negotiation-lab)** lets you negotiate with Copilot and resume a session saved in SharePoint.
