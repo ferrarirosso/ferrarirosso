@@ -12,7 +12,7 @@ I build **AI applications and open-source tools for Microsoft 365**, from multil
 
 I’m a **Microsoft MVP** for Microsoft 365 Development and SharePoint. I’ve spent over 30 years building software and now work at [Die Mobiliar](https://www.mobiliar.ch/) in Bern, Switzerland.
 
-[My articles on PuntoBello](https://www.puntobello.ch/en/nello/) · [LinkedIn](https://www.linkedin.com/in/nello-d-andrea/) · [Email](mailto:nello@dandrea.ch)
+[My articles on PuntoBello](https://www.puntobello.ch/en/nello/) · [LinkedIn](https://www.linkedin.com/in/nello-d-andrea/) · [Credly](https://www.credly.com/users/nello-d-andrea/badges/credly) · [Email](mailto:nello@dandrea.ch)
 
 ## ESPC webinars
 
