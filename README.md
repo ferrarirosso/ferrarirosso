@@ -8,27 +8,38 @@
   </picture>
 </a>
 
-I build Microsoft 365 apps at [Die Mobiliar](https://www.mobiliar.ch/) in Bern, Switzerland. I also develop open-source tools for the SharePoint Framework (SPFx).
+I build **AI applications and open-source tools for Microsoft 365**, from multilingual SharePoint search to Copilot components and agents that review Word documents.
+
+I’m a **Microsoft MVP** for Microsoft 365 Development and SharePoint. I’ve spent over 30 years building software and now work at [Die Mobiliar](https://www.mobiliar.ch/) in Bern, Switzerland.
 
 [My articles on PuntoBello](https://www.puntobello.ch/en/nello/) · [LinkedIn](https://www.linkedin.com/in/nello-d-andrea/) · [Email](mailto:nello@dandrea.ch)
 
+## ESPC webinars
+
+**[More Than Switching On AI — Semantic Search in SharePoint](https://espc.tech/learning-hub/webinar/more-than-switching-on-ai-semantic-search-for-a-multilingual-sharepoint-intranet/)** · Nov 2026<br>Fabian Hutzli, Nicole Beck Dekkara and I compared three search approaches across four languages. We checked citations and tested questions with no answer in the source documents.<br>[Copilot Search and Retrieval APIs](https://www.puntobello.ch/en/nello/copilot_api_showcase/) · [Sample code](https://github.com/ferrarirosso/react-copilot-apis)
+
+**[Succeeding with SPFx — Building reusable components](https://espc.tech/learning-hub/webinar/succeeding-with-spfx-building-reusable-components-that-scale-across-your-enterprise/)** · 2025<br>I showed how our SharePoint Framework (SPFx) prototype grew into a set of components serving **6,000+ employees**.
+
 ## SPFx Copilot UX Components
 
-I contributed these samples to [pnp/spfx-copilot-components](https://github.com/pnp/spfx-copilot-components).
+My [26 merged pull requests](https://github.com/search?q=author%3Aferrarirosso+org%3Apnp+is%3Amerged+is%3Apublic&type=pullrequests) across five PnP repositories include these three [Copilot samples](https://github.com/pnp/spfx-copilot-components).
 
-- **[Content Lens](https://github.com/pnp/spfx-copilot-components/tree/main/samples/sharepoint-content-lens)** highlights wording and accessibility issues on live SharePoint pages.
-- **[Negotiation Lab](https://github.com/pnp/spfx-copilot-components/tree/main/samples/negotiation-lab)** lets you exchange offers with Copilot and save sessions in SharePoint.
-- **[Choice Relay](https://github.com/pnp/spfx-copilot-components/tree/main/samples/choice-relay)** sends a user’s choice from React to Copilot to trigger a second tool.
+- **[Content Lens](https://github.com/pnp/spfx-copilot-components/tree/main/samples/sharepoint-content-lens)** highlights Copilot’s editorial feedback directly on live SharePoint pages.
+- **[Negotiation Lab](https://github.com/pnp/spfx-copilot-components/tree/main/samples/negotiation-lab)** lets you negotiate with Copilot and resume a session saved in SharePoint.
+- **[Choice Relay](https://github.com/pnp/spfx-copilot-components/tree/main/samples/choice-relay)** shows how a choice in React prompts Copilot to call a second tool.
 
 ## Professional projects
 
-- **PuntoBello** is our SharePoint suite at Die Mobiliar. It covers [real-time news](https://github.com/diemobiliar/puntobello-realtimenews), [personalised app shortcuts](https://github.com/diemobiliar/puntobello-userapps), [in-page navigation](https://github.com/diemobiliar/puntobello-anchor) and [multilingual documents](https://github.com/diemobiliar/puntobello-multilingualdocument).
-- **[PANTOUM](https://github.com/pantoum-spfx/pantoum)** upgrades SPFx projects and fixes build errors.
-- **[Imageo](https://github.com/ferrarirosso/react-imageo)** lets authors generate and edit images while writing a SharePoint page.
-- **[MCP365 Explorer](https://github.com/ferrarirosso/mcp365-explorer)** calls Microsoft 365 tools via the Model Context Protocol (MCP).
-- **[spfx-foundry-deploy](https://github.com/ferrarirosso/spfx-foundry-deploy)** deploys an Azure proxy between SPFx and Microsoft Foundry.
+- **PuntoBello** is our SharePoint suite at Die Mobiliar for [real-time news](https://github.com/diemobiliar/puntobello-realtimenews), [personalised app shortcuts](https://github.com/diemobiliar/puntobello-userapps), [in-page navigation](https://github.com/diemobiliar/puntobello-anchor) and [multilingual documents](https://github.com/diemobiliar/puntobello-multilingualdocument).
+- **[GriMoire](https://www.puntobello.ch/en/nello/painting_grimoire/)** is the AI assistant I built for the 2026 SharePoint Hackathon. It combines voice, search and 100 Microsoft 365 actions.
+- **[PANTOUM](https://github.com/pantoum-spfx/pantoum)** automates SPFx upgrades and rebuilds projects to verify AI-generated fixes.
+- **[Imageo](https://github.com/ferrarirosso/react-imageo)** uses generative AI to create and edit images inside SharePoint.
+- **[MCP365 Explorer](https://github.com/ferrarirosso/mcp365-explorer)** uses the Model Context Protocol (MCP) to let agents query SharePoint lists and annotate Word documents.
+- **[spfx-foundry-deploy](https://github.com/ferrarirosso/spfx-foundry-deploy)** connects SPFx to Microsoft Foundry without exposing keys in the browser.
 
 ## Recent writing
+
+In 2026, I published [21 technical articles on PuntoBello](https://www.puntobello.ch/en/nello/).
 
 - [How I built a SharePoint image editor with MAI Image 2.7 Flash](https://www.puntobello.ch/en/nello/imageo_mai_image_27_flash/) · Nov 2026
 - [Building a negotiation trainer with SPFx and Copilot](https://www.puntobello.ch/en/nello/negotiation_lab_spfx_copilot_component/) · Oct 2026
